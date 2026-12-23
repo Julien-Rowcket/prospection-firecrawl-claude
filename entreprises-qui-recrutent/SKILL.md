@@ -10,7 +10,7 @@ Résultat attendu : une liste courte, datée et vérifiée. Dix lignes sûres va
 
 ## Ce qu'il faut
 
-- Le connecteur Firecrawl activé dans Claude.
+- Le connecteur Firecrawl activé dans Claude, avec l'outil `jobs_search`.
 - Trois réponses de l'utilisateur : la zone, la taille d'entreprise, le nombre de lignes voulu. S'il ne précise pas : France, 10 à 99 salariés, 10 lignes.
 
 ## Étape 1 : chercher les offres
@@ -23,6 +23,8 @@ Appeler `jobs_search` avec :
 - `group_by` : `employer`
 - `limit` : 40
 - `max_credits` : 100
+
+Si `jobs_search` n'est pas disponible, s'arrêter et le dire à l'utilisateur. Lui proposer d'ajouter Firecrawl comme connecteur personnalisé avec l'adresse `https://mcp.firecrawl.dev/v2/mcp-oauth`, puis de relancer sa demande. Ne pas remplacer cette étape par une recherche web : les dates et les doublons ne seraient plus contrôlés.
 
 Ne jamais ajouter « B2B », un secteur ou une compétence dans `query`. Les mots sont comparés un par un au titre de l'offre, et un mot de trop vide la liste.
 

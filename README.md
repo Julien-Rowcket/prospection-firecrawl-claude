@@ -9,7 +9,9 @@ Une PME qui recrute un commercial veut plus de clients. Cette compétence pour C
 ## Ce qu'il te faut
 
 - Un compte Claude
-- Un compte [Firecrawl](https://www.firecrawl.dev), branché dans Claude depuis le menu des connecteurs
+- Un compte [Firecrawl](https://firecrawl.link/julien-fontaine) (lien partenaire), branché dans Claude depuis le menu des connecteurs
+
+Le lien Firecrawl est un lien partenaire : si tu t'abonnes, je touche une commission, sans surcoût pour toi. Tu peux aussi passer par [firecrawl.dev](https://www.firecrawl.dev).
 
 ## Installation
 
@@ -24,6 +26,12 @@ Une PME qui recrute un commercial veut plus de clients. Cette compétence pour C
 > Trouve les PME de 10 à 99 salariés qui recrutent un commercial autour de Lyon cette semaine.
 
 Tu reçois un tableau : entreprise, ville, taille, poste, date de l'offre et lien. Et, à part, ce qu'il reste à vérifier à la main.
+
+## Si Claude ne trouve pas les offres d'emploi
+
+La recherche d'offres n'est peut-être pas incluse dans ton connecteur Firecrawl. Dans Claude, ajoute un connecteur personnalisé avec cette adresse, puis relance ta demande :
+
+`https://mcp.firecrawl.dev/v2/mcp-oauth`
 
 ## Ce que ça coûte
 
